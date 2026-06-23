@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Istanbul Travel Guide · Jul 29 – Aug 10</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#F7F3ED;--ink:#1C1712;--red:#C0392B;--gold:#C9963A;--teal:#2E7D6E;--mist:#D4E8E2;--stone:#8A7E72;--paper:#FEFCF8;--card:#FFFFFF;--border:#E5DED4}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.hero{background:linear-gradient(160deg,#1C1712 0%,#2A1F14 60%,#3D2B18 100%);color:#F7F3ED;padding:72px 24px 56px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 100%,rgba(201,150,58,.15) 0%,transparent 70%);pointer-events:none}
+.hero-eyebrow{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.06;margin-bottom:14px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:.93rem;color:#b0a28e;max-width:520px;margin:0 auto 32px;line-height:1.65;font-weight:300}
+.hero-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:5px 14px;font-size:.72rem;font-family:'DM Mono',monospace;color:#9a8c7c;letter-spacing:.04em}
+.tabs-bar{position:sticky;top:0;z-index:200;background:#1C1712;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:center;gap:0;overflow-x:auto;scrollbar-width:none}
+.tabs-bar::-webkit-scrollbar{display:none}
+.tab-btn{background:none;border:none;color:#6a5e52;font-family:'DM Sans',sans-serif;font-size:.73rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;padding:12px 16px;cursor:pointer;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
+.tab-btn:hover{color:#c5b89a}
+.tab-btn.active{color:var(--gold);border-bottom-color:var(--gold)}
+.section{display:none;padding:40px 20px 80px;max-width:1160px;margin:0 auto}
+.section.active{display:block}
+.sec-title{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:700;margin-bottom:5px}
+.sec-sub{font-size:.82rem;color:var(--stone);font-weight:300;margin-bottom:28px}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.card-head{padding:18px 18px 12px;border-bottom:1px solid var(--border)}
+.card-body{padding:14px 18px 18px}
+.card-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:2px}
+.card-sub{font-size:.7rem;color:var(--red);font-family:'DM Mono',monospace;letter-spacing:.04em}
+.card-desc{font-size:.78rem;color:#555;line-height:1.6;margin-bottom:10px;font-weight:300}
+.badge{display:inline-block;padding:3px 9px;border-radius:100px;font-size:.66rem;font-family:'DM Mono',monospace}
+.badge-red{background:#FDE8E8;color:var(--red)}
+.badge-gold{background:#FDF3DC;color:#8a6010}
+.badge-teal{background:#DCF0EB;color:#1d5a4d}
+.badge-stone{background:#F0ECE6;color:var(--stone)}
+.badge-blue{background:#E0EEFF;color:#1a4a8a}
+.sep{height:1px;background:var(--border);margin:28px 0}
+.mono{font-family:'DM Mono',monospace}
+/* SCORES */
+.scores{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.score-row{display:flex;align-items:center;gap:8px}
+.score-label{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.08em;text-transform:uppercase;color:var(--stone);min-width:54px}
+.score-bar{flex:1;height:4px;background:#f0ebe1;border-radius:100px;overflow:hidden}
+.score-fill{height:100%;border-radius:100px;background:var(--red)}
+.score-val{font-family:'DM Mono',monospace;font-size:.65rem;color:var(--ink);min-width:20px;text-align:right}
+/* AREA TABS */
+.area-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.area-tab{background:var(--card);border:1px solid var(--border);border-radius:100px;padding:6px 14px;font-size:.74rem;cursor:pointer;transition:all .18s;font-weight:500}
+.area-tab:hover{border-color:var(--gold);color:var(--gold)}
+.area-tab.active{background:var(--ink);border-color:var(--ink);color:var(--gold)}
+.area-section{display:none}
+.area-section.active{display:block}
+.area-header{padding:16px 20px;background:linear-gradient(135deg,#1C1712,#2A1F14);border-radius:12px;margin-bottom:16px;color:#F7F3ED}
+.area-name{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:3px}
+.area-desc{font-size:.75rem;color:#b0a28e;font-weight:300;line-height:1.5}
+/* HOTEL CARDS */
+.hotel-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.hotel-badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.62rem;font-family:'DM Mono',monospace;margin-right:4px;margin-bottom:2px}
+.hb-hotel{background:#E0EEFF;color:#1a4a8a}
+.hb-airbnb{background:#FFE8E0;color:#c03020}
+.hb-value{background:#DCF0EB;color:#1d5a4d}
+.hb-luxury{background:#FDF3DC;color:#8a6010}
+.hotel-head{padding:14px 16px 10px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.hotel-name{font-weight:600;font-size:.9rem;margin-bottom:3px}
+.hotel-type-area{font-size:.68rem;color:var(--stone);font-family:'DM Mono',monospace}
+.hotel-price-block{text-align:right;flex-shrink:0}
+.hotel-price{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--red)}
+.hotel-price-usd{font-size:.65rem;color:var(--stone);font-family:'DM Mono',monospace}
+.hotel-body{padding:12px 16px 14px}
+.hotel-pros{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.pro{font-size:.72rem;color:#444;display:flex;gap:5px;align-items:flex-start;line-height:1.4}
+.pro::before{content:'✓';color:var(--teal);font-weight:700;flex-shrink:0;font-size:.68rem;margin-top:2px}
+/* FOOD */
+.food-cat-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;margin:28px 0 12px;display:flex;align-items:center;gap:8px}
+.food-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-bottom:6px}
+.food-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
+.food-name{font-weight:600;font-size:.88rem;margin-bottom:2px}
+.food-loc{font-size:.7rem;color:var(--stone);margin-bottom:6px}
+.food-desc{font-size:.74rem;color:#555;line-height:1.55;margin-bottom:8px;font-weight:300}
+.food-ratings{display:flex;gap:6px;flex-wrap:wrap}
+.f-rate{font-size:.63rem;font-family:'DM Mono',monospace;padding:2px 6px;border-radius:4px;background:var(--bg);color:var(--stone)}
+.f-rate strong{color:var(--ink)}
+/* FLIGHTS */
+.f-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+.f-airline-name{font-weight:600;font-size:.88rem;margin-bottom:2px}
+.f-type{font-size:.7rem;color:var(--stone);margin-bottom:8px;font-family:'DM Mono',monospace}
+.f-price{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--red)}
+.f-price-sub{font-size:.68rem;color:var(--stone);margin-bottom:2px}
+.f-details{font-size:.72rem;color:#555;margin-top:6px;line-height:1.5}
+.f-tip{background:#FDF3DC;border-radius:10px;padding:14px 16px;font-size:.75rem;color:#7a5a10;margin-top:16px;line-height:1.55}
+/* ATTRACTIONS */
+.attr-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+.attr-name{font-weight:600;font-size:.88rem;margin-bottom:2px}
+.attr-area{font-size:.68rem;color:var(--stone);font-family:'DM Mono',monospace;margin-bottom:6px}
+.attr-desc{font-size:.73rem;color:#555;line-height:1.55;margin-bottom:8px;font-weight:300}
+.attr-fee{font-family:'DM Mono',monospace;font-size:.72rem;font-weight:700;color:var(--teal)}
+.attr-tip{font-size:.68rem;color:var(--stone);margin-top:4px;font-style:italic}
+/* ITINERARY */
+.itin-tabs{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap}
+.itin-tab{padding:10px 24px;border-radius:100px;border:2px solid var(--border);background:var(--card);cursor:pointer;font-weight:600;font-size:.82rem;transition:all .2s}
+.itin-tab.low.active{background:#DCF0EB;border-color:var(--teal);color:var(--teal)}
+.itin-tab.mid.active{background:#FDF3DC;border-color:var(--gold);color:#8a6010}
+.itin-tab.high.active{background:#FDE8E8;border-color:var(--red);color:var(--red)}
+.itin-tab:hover{border-color:var(--gold)}
+.itin-plan{display:none}
+.itin-plan.active{display:block}
+.cost-summary{border-radius:14px;padding:20px 24px;margin-bottom:24px;border:2px solid}
+.cost-summary.low{background:#DCF0EB;border-color:var(--teal)}
+.cost-summary.mid{background:#FDF3DC;border-color:var(--gold)}
+.cost-summary.high{background:#FDE8E8;border-color:var(--red)}
+.cost-title{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;margin-bottom:12px}
+.cost-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:14px}
+.cost-item{display:flex;flex-direction:column;gap:2px}
+.cost-item-label{font-size:.68rem;color:#666;font-family:'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.cost-item-val{font-weight:700;font-size:.95rem}
+.cost-total{font-size:.8rem;padding:10px 14px;border-radius:8px;background:rgba(255,255,255,.6);font-weight:600}
+.itin-day{margin-bottom:6px}
+.itin-day-head{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--border);border-radius:10px;cursor:pointer;transition:background .15s;user-select:none}
+.itin-day-head:hover{background:#faf7f2}
+.itin-day-num{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#ddd;min-width:32px;line-height:1}
+.itin-day-num.hl{color:var(--gold)}
+.itin-day-info{flex:1}
+.itin-day-date{font-family:'DM Mono',monospace;font-size:.65rem;color:var(--stone);letter-spacing:.08em;text-transform:uppercase;margin-bottom:1px}
+.itin-day-title{font-weight:600;font-size:.9rem}
+.itin-day-sub{font-size:.73rem;color:var(--stone);font-weight:300}
+.itin-day-cost{font-family:'DM Mono',monospace;font-size:.72rem;font-weight:700;color:var(--teal);white-space:nowrap}
+.itin-arr{font-size:.75rem;color:var(--stone);transition:transform .2s;flex-shrink:0}
+.itin-arr.open{transform:rotate(180deg)}
+.itin-content{display:none;padding:14px 18px 18px;background:var(--paper);border:1px solid var(--border);border-top:none;border-radius:0 0 10px 10px;margin-top:-6px}
+.itin-content.open{display:block}
+.itin-items{display:flex;flex-direction:column;gap:9px;margin-top:2px}
+.itin-item{display:flex;gap:10px}
+.itin-time{font-family:'DM Mono',monospace;font-size:.67rem;color:var(--stone);min-width:44px;padding-top:2px}
+.itin-dot{width:7px;height:7px;border-radius:50%;background:var(--red);flex-shrink:0;margin-top:4px}
+.itin-detail{flex:1}
+.itin-act{font-weight:600;font-size:.82rem;margin-bottom:1px}
+.itin-note{font-size:.72rem;color:#666;line-height:1.5;font-weight:300}
+.itin-c{font-family:'DM Mono',monospace;font-size:.63rem;color:var(--teal);margin-top:2px}
+/* CHECKBOXES in itinerary */
+.itin-check{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);transition:background .15s;cursor:pointer;margin-bottom:6px}
+.itin-check:hover{background:#faf7f2}
+.itin-check input[type=checkbox]{width:15px;height:15px;margin-top:3px;accent-color:var(--teal);cursor:pointer;flex-shrink:0}
+.itin-check.checked{background:#DCF0EB;border-color:#b0d8cc}
+.itin-check-label{flex:1}
+.itin-check-act{font-weight:600;font-size:.82rem;margin-bottom:1px}
+.itin-check-note{font-size:.7rem;color:#666;line-height:1.5;font-weight:300}
+.itin-check-cost{font-family:'DM Mono',monospace;font-size:.65rem;color:var(--teal);margin-top:2px;font-weight:700}
+/* RUNNING COST */
+.running-cost{position:sticky;top:47px;z-index:100;background:var(--ink);color:#F7F3ED;padding:10px 20px;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap}
+.rc-item{text-align:center}
+.rc-label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:#8a7c68;margin-bottom:1px}
+.rc-val{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--gold)}
+.rc-divider{width:1px;height:30px;background:rgba(255,255,255,.1)}
+/* DAY TRIPS */
+.dt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.dt-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.dt-head{padding:16px 18px 12px;border-bottom:1px solid var(--border)}
+.dt-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:2px}
+.dt-meta{font-size:.68rem;color:var(--stone);font-family:'DM Mono',monospace}
+.dt-body{padding:14px 18px 16px}
+.t-tag{font-size:.66rem;padding:2px 8px;border-radius:5px;background:var(--mist);color:#1d5a4d;font-family:'DM Mono',monospace;display:inline-block;margin:2px}
+@media(max-width:640px){.tab-btn{padding:10px 10px;font-size:.66rem}.hero h1{font-size:1.9rem}.cost-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-eyebrow">Complete Travel Guide · 13 Days · 5 Adults + 1 Child</div>
+  <h1><em>İstanbul</em> & Türkiye</h1>
+  <p class="hero-sub">July 29 – August 10, 2026 · Flights · Hotels · Food · Sights · Day Trips · 3 Budget Itineraries</p>
+  <div class="hero-pills">
+    <span class="pill">✈ Dubai → Istanbul</span>
+    <span class="pill">✈ Dallas → Istanbul</span>
+    <span class="pill">🏨 10 areas · 35+ stays</span>
+    <span class="pill">🍽 50+ restaurants</span>
+    <span class="pill">🚌 9 day trips</span>
+    <span class="pill">🏛 30+ attractions</span>
+  </div>
+</div>
+
+<nav class="tabs-bar">
+  <button class="tab-btn active" onclick="showTab('hotels',this)">Hotels</button>
+  <button class="tab-btn" onclick="showTab('flights',this)">Flights</button>
+  <button class="tab-btn" onclick="showTab('attractions',this)">Attractions</button>
+  <button class="tab-btn" onclick="showTab('daytrips',this)">Day Trips</button>
+  <button class="tab-btn" onclick="showTab('food',this)">Food & Drink</button>
+  <button class="tab-btn" onclick="showTab('itinerary',this)">Itinerary</button>
+</nav>
+
+<!-- ══════ HOTELS ══════ -->
+<section id="hotels" class="section active">
+  <div class="sec-title">Hotels & Airbnbs by Area</div>
+  <p class="sec-sub">5 adults + 1 child · 2+ rooms needed · Prices per room/apartment per night · AED & USD shown</p>
+  <div class="area-tabs" id="areaTabs"></div>
+  <div id="areaContent"></div>
+</section>
+
+<!-- ══════ FLIGHTS ══════ -->
+<section id="flights" class="section">
+  <div class="sec-title">Return Flights</div>
+  <p class="sec-sub">Departing Jul 29 · Returning Aug 10 · All prices RETURN per person · Economy class</p>
+  <div style="margin-bottom:28px">
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px">
+      <span style="font-size:1.8rem">🇦🇪</span>
+      <div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700">Dubai (DXB) → Istanbul (IST) → Dubai</div>
+        <div style="font-size:.76rem;color:var(--stone)">~5 hrs each way · 3 direct carriers · Jul 29 out · Aug 10 return</div>
+      </div>
+    </div>
+    <div class="grid-2" id="dxbFlights"></div>
+    <div class="f-tip">💡 <strong>Dubai booking tip:</strong> For 6 passengers (5 adults + child), budget <strong>AED 7,000–12,000 per person return</strong> on a quality carrier in late July. Book now — peak summer fares rise fast. Turkish Airlines and Emirates both offer direct service. Choose IST (not SAW/Sabiha) — it's closer to the old city. Emirates miles holders: check for award availability.</div>
+  </div>
+  <div class="sep"></div>
+  <div style="margin-bottom:28px">
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px">
+      <span style="font-size:1.8rem">🇺🇸</span>
+      <div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700">Dallas (DFW) → Istanbul (IST) → Dallas</div>
+        <div style="font-size:.76rem;color:var(--stone)">~12 hrs direct (TK) · Jul 29 out · Aug 10 return</div>
+      </div>
+    </div>
+    <div class="grid-2" id="dfwFlights"></div>
+    <div class="f-tip">💡 <strong>Dallas booking tip:</strong> Turkish Airlines is the <em>only</em> carrier flying DFW→IST nonstop. For Jul 29, one-way is ~$750–900/person, so a <strong>return ticket runs $1,400–1,800/person</strong>. Qatar Airways via Doha is often $200–400 cheaper with comparable service. American Airlines partners with British Airways via London. Book 4–6 weeks out minimum for summer.</div>
+  </div>
+</section>
+
+<!-- ══════ ATTRACTIONS ══════ -->
+<section id="attractions" class="section">
+  <div class="sec-title">Places to Visit</div>
+  <p class="sec-sub">Mosques · Palaces · Museums · Towers · Bazaars · Malls · Parks · Entrance fees in AED & USD</p>
+  <div id="attrContent"></div>
+</section>
+
+<!-- ══════ DAY TRIPS ══════ -->
+<section id="daytrips" class="section">
+  <div class="sec-title">Day Trips from Istanbul</div>
+  <p class="sec-sub">All reachable in 1–3 hours · Best on weekdays to avoid weekend locals · Transport & cost included</p>
+  <div class="dt-grid" id="dtGrid"></div>
+</section>
+
+<!-- ══════ FOOD ══════ -->
+<section id="food" class="section">
+  <div class="sec-title">Food & Drink Guide</div>
+  <p class="sec-sub">From ₺20 simit to ₺5,000 tasting menus · Rated on cost, quality, view & vibe</p>
+  <div id="foodContent"></div>
+</section>
+
+<!-- ══════ ITINERARY ══════ -->
+<section id="itinerary" class="section">
+  <div class="sec-title">13-Day Itinerary</div>
+  <p class="sec-sub">Jul 29 – Aug 10 · Choose your budget level · Check/uncheck activities to adjust cost</p>
+  <div class="itin-tabs">
+    <button class="itin-tab low active" onclick="showPlan('low',this)">🌿 Budget · Low Cost</button>
+    <button class="itin-tab mid" onclick="showPlan('mid',this)">⭐ Balanced · Mid Range</button>
+    <button class="itin-tab high" onclick="showPlan('high',this)">✨ Premium · High End</button>
+  </div>
+  <div id="itinPlans"></div>
+</section>
+
+<script>
+// ══════════════════════════════════════════
+// DATA
+// ══════════════════════════════════════════
+
+const AED_RATE = 3.67; // 1 USD = 3.67 AED
+
+function usd(aed){ return (aed/AED_RATE).toFixed(0); }
+function both(aed){ return `AED ${aed.toLocaleString()} <span style="color:var(--stone);font-size:.85em">/ $${usd(aed)}</span>`; }
+
+const hotelAreas = [
+  {
+    id:"sultanahmet",name:"Sultanahmet",
+    desc:"Historic old city — Hagia Sophia, Blue Mosque, Grand Bazaar all walkable. Tourist-heavy but unbeatable for sightseeing. Best base for first-timers.",
+    vibe:"Historic · Touristy · Walkable · Central",
+    hotels:[
+      {name:"Four Seasons Hotel at Sultanahmet",type:"Hotel",tier:"Luxury",priceAED:1650,note:"per room/night",pros:["Converted Ottoman prison — stunning heritage","Steps from Hagia Sophia","Family suites with connecting rooms","World-class service","Pool and spa"],tags:["Iconic","Heritage","Luxury"]},
+      {name:"Seven Hills Palace Hotel & Spa",type:"Hotel",tier:"Mid-High",priceAED:520,note:"per room/night",pros:["Rooftop terrace with Bosphorus & Hagia Sophia views","Family suites available","Rooftop restaurant with incredible views","5-min walk to all major sights"],tags:["Rooftop","Family","Views"]},
+      {name:"Sura Hagia Sophia Hotel",type:"Hotel",tier:"Mid",priceAED:420,note:"per room/night",pros:["2-min walk from Sultanahmet tram stop","Family rooms with connecting doors","Breakfast included","Turkish bath on site"],tags:["Value","Central","Tram access"]},
+      {name:"Airbnb: Ottoman Apt near Blue Mosque",type:"Airbnb",tier:"Value",priceAED:680,note:"whole apt/night · 3 bed",pros:["3 bedrooms for all 6 guests","Full kitchen saves on meals","Rooftop terrace with mosque views","Authentic neighbourhood feel"],tags:["Whole apt","3 beds","Kitchen"]}
+    ]
+  },
+  {
+    id:"beyoglu",name:"Beyoğlu / Taksim",
+    desc:"Vibrant modern district. Istiklal Avenue, Galata Tower, rooftop bars, best nightlife. Tram connection to old city. More cosmopolitan feel.",
+    vibe:"Lively · Cosmopolitan · Trendy · Great food",
+    hotels:[
+      {name:"Marmara Taksim",type:"Hotel",tier:"Mid-High",priceAED:620,note:"per room/night",pros:["Directly on Taksim Square","Rooftop pool — rare in central Istanbul","Connecting rooms for families","Tram to Sultanahmet at door"],tags:["Pool","Taksim","Rooftop"]},
+      {name:"Pera Palace Hotel",type:"Hotel",tier:"Luxury",priceAED:1100,note:"per room/night",pros:["Legendary historic hotel (1892)","Agatha Christie wrote here","Stunning Ottoman interior","Excellent location near Istiklal"],tags:["Iconic","Historic","Luxury"]},
+      {name:"CVK Park Bosphorus Hotel",type:"Hotel",tier:"Mid-High",priceAED:700,note:"per room/night",pros:["Large rooms ideal for families","Indoor & outdoor pools","Between Taksim and Bosphorus","Kids very welcome, family infrastructure"],tags:["Pool","Family","Large rooms"]},
+      {name:"Airbnb: Cihangir 3-bed Apt",type:"Airbnb",tier:"Value",priceAED:750,note:"whole apt/night · 3 bed",pros:["Bohemian Cihangir neighbourhood","Bosphorus view from balcony","3 bedrooms, full kitchen","Walking distance to Galata & Istiklal"],tags:["Whole apt","3 beds","Views"]}
+    ]
+  },
+  {
+    id:"karakoy",name:"Karaköy & Galata",
+    desc:"The hippest neighbourhood in Istanbul. Specialty coffee, converted warehouses, galleries, best brunch spots. 10 min walk to Grand Bazaar.",
+    vibe:"Artsy · Cool · Caffeinated · Hip",
+    hotels:[
+      {name:"The Galata Istanbul Hotel",type:"Hotel",tier:"Mid-High",priceAED:580,note:"per room/night",pros:["Boutique hotel in the heart of Galata","Rooftop bar with tower views","Walk to everything","Stylish interiors"],tags:["Boutique","Rooftop","Location"]},
+      {name:"Vault Karakoy",type:"Hotel",tier:"Mid-High",priceAED:660,note:"per room/night",pros:["Converted 19th century bank","Stunning preserved architecture","Excellent restaurant on site","Galata Bridge & Bosphorus access"],tags:["Design","Historic","Unique"]},
+      {name:"Airbnb: Karaköy Loft",type:"Airbnb",tier:"Mid",priceAED:580,note:"whole apt/night · 2 bed",pros:["Industrial-chic loft aesthetic","Walking distance to best coffee shops","2 bedrooms + sofa bed for 6","Rooftop access in many buildings"],tags:["Loft","2 beds","Walkable"]},
+      {name:"Airbnb: Galata Tower view apt",type:"Airbnb",tier:"Mid",priceAED:640,note:"whole apt/night · 3 bed",pros:["Direct Galata Tower views","3 bedrooms for full group","Modern renovation","Best cafés downstairs"],tags:["Whole apt","Tower view","3 beds"]}
+    ]
+  },
+  {
+    id:"besiktas",name:"Beşiktaş",
+    desc:"Local waterfront district beloved by Istanbulites. Great fish restaurants, Çırağan Palace, Dolmabahçe nearby. Feels less tourist-heavy.",
+    vibe:"Local · Bosphorus · Lively · Authentic",
+    hotels:[
+      {name:"Conrad Istanbul Bosphorus",type:"Hotel",tier:"Luxury",priceAED:1100,note:"per room/night",pros:["Outdoor terrace pool with Bosphorus views","Large rooms built for families","Kids summer programme","10 min taxi to Sultanahmet"],tags:["Luxury","Pool","Bosphorus"]},
+      {name:"Çırağan Palace Kempinski",type:"Hotel",tier:"Ultra Luxury",priceAED:2800,note:"per room/night",pros:["Swimming in a Bosphorus-edge pool","Actual Ottoman palace building","Most iconic hotel in Istanbul","Legendary service, family suites"],tags:["Iconic","Palace","Splurge"]},
+      {name:"Airbnb: Beşiktaş Bosphorus View",type:"Airbnb",tier:"Mid-High",priceAED:820,note:"whole apt/night · 2 bed",pros:["Direct Bosphorus strait views","15 min from Sultanahmet","Local neighbourhood feel","Near fish markets and bakeries"],tags:["Bosphorus view","2 beds","Local"]},
+      {name:"Swissôtel The Bosphorus",type:"Hotel",tier:"Luxury",priceAED:1050,note:"per room/night",pros:["Multiple pools including Bosphorus-view","Huge rooms great for families","Multiple restaurants","Spa and wellness centre"],tags:["Pool","Luxury","Family"]}
+    ]
+  },
+  {
+    id:"balat",name:"Balat & Fener",
+    desc:"Istanbul's most photogenic neighbourhood. Colourful Ottoman houses, Greek heritage, antique shops, rapidly growing café scene. Quiet and authentic.",
+    vibe:"Photogenic · Artistic · Historic · Quiet",
+    hotels:[
+      {name:"Airbnb: Balat Colourful House",type:"Airbnb",tier:"Value",priceAED:480,note:"whole apt/night · 3 bed",pros:["Inside a traditional Ottoman house","Most Instagram-worthy neighbourhood","3 bedrooms, unique character","Quiet streets, local bakeries nearby"],tags:["Unique","Ottoman house","3 beds"]},
+      {name:"Airbnb: Fener Waterfront Apt",type:"Airbnb",tier:"Value",priceAED:520,note:"whole apt/night · 2 bed",pros:["Golden Horn water views","Walking distance to Balat","2 bed + sofabed setup","Close to Chora Church"],tags:["Waterfront","2 beds","Authentic"]},
+      {name:"Hotel Balat Istanbul",type:"Hotel",tier:"Mid",priceAED:380,note:"per room/night",pros:["Boutique hotel in restored building","Charming rooftop terrace","10 min to Grand Bazaar by tram","Very friendly staff"],tags:["Boutique","Value","Rooftop"]},
+      {name:"Airbnb: Balat Artist Loft",type:"Airbnb",tier:"Value",priceAED:440,note:"whole apt/night · 2 bed",pros:["Artistic neighbourhood vibe","Great for photography lovers","Local bakeries and cafés below","25 min to Sultanahmet by tram"],tags:["Artsy","2 beds","Affordable"]}
+    ]
+  },
+  {
+    id:"kadikoy",name:"Kadıköy (Asian Side)",
+    desc:"Cross the Bosphorus for authentic Istanbul — local food scene, craft beer, vibrant markets and a relaxed creative crowd. 20 min ferry to old city.",
+    vibe:"Authentic · Bohemian · Affordable · Local",
+    hotels:[
+      {name:"Airbnb: Kadıköy 3-bed Modern Apt",type:"Airbnb",tier:"Value",priceAED:550,note:"whole apt/night · 3 bed",pros:["Most authentic Istanbul neighbourhood","30% cheaper than European side","3 bedrooms for full group","20 min ferry to Sultanahmet"],tags:["Value","3 beds","Authentic"]},
+      {name:"Hilton Istanbul Kozyatağı",type:"Hotel",tier:"Mid-High",priceAED:620,note:"per room/night",pros:["Large Hilton with pool","Family-friendly infrastructure","Good base for Asian side","Free shuttle to ferry terminal"],tags:["Pool","Family","Hilton"]},
+      {name:"Airbnb: Moda Bosphorus View",type:"Airbnb",tier:"Mid",priceAED:680,note:"whole apt/night · 2 bed",pros:["Trendy Moda neighbourhood","Bosphorus views across to Europe","Walking to Kadıköy market","20 min ferry to old city"],tags:["Bosphorus view","2 beds","Moda"]},
+      {name:"DoubleTree by Hilton Kadıköy",type:"Hotel",tier:"Mid",priceAED:480,note:"per room/night",pros:["Reliable mid-range chain","Good breakfast","10 min walk to Kadıköy market","Metro + ferry access nearby"],tags:["Reliable","Mid-range","Good value"]}
+    ]
+  },
+  {
+    id:"nisantasi",name:"Nişantaşı",
+    desc:"Istanbul's upscale European-feel neighbourhood. Designer boutiques, best patisseries, quiet leafy streets and an affluent local vibe.",
+    vibe:"Upscale · Quiet · Designer · Local chic",
+    hotels:[
+      {name:"The St. Regis Istanbul",type:"Hotel",tier:"Ultra Luxury",priceAED:2100,note:"per room/night",pros:["Most luxurious hotel in Nişantaşı","Butler service","Excellent spa and dining","Walking to designer shopping"],tags:["Ultra luxury","Butler","Spa"]},
+      {name:"The House Hotel Nişantaşı",type:"Hotel",tier:"Luxury",priceAED:950,note:"per room/night",pros:["Boutique luxury in converted mansion","Beautiful design hotel","Excellent restaurant","Quiet residential streets"],tags:["Boutique","Design","Quiet"]},
+      {name:"Airbnb: Nişantaşı Designer Apt",type:"Airbnb",tier:"Mid-High",priceAED:780,note:"whole apt/night · 2 bed",pros:["Stylish modern flat","Best shopping street below","Quiet neighbourhood for kids","25 min tram to Sultanahmet"],tags:["Stylish","2 beds","Shopping"]},
+      {name:"Airbnb: Teşvikiye Penthouse",type:"Airbnb",tier:"Luxury",priceAED:1200,note:"whole apt/night · 3 bed",pros:["Penthouse with rooftop terrace","Stunning city views","3 bedrooms, luxury finishes","Walking to Abdi İpekçi street"],tags:["Penthouse","3 beds","Rooftop"]}
+    ]
+  },
+  {
+    id:"sirkeci",name:"Sirkeci & Eminönü",
+    desc:"Old city gateway district at the mouth of the Bosphorus. Ferry terminals, Spice Bazaar, Orient Express station. Extremely central and walkable.",
+    vibe:"Historic · Central · Ferry access · Affordable",
+    hotels:[
+      {name:"Sirkeci Mansion Hotel",type:"Hotel",tier:"Mid",priceAED:450,note:"per room/night",pros:["Walking to Grand Bazaar, Hagia Sophia","Ferry terminals 5 min walk","Excellent breakfast","Hammam on site"],tags:["Central","Walkable","Value"]},
+      {name:"Neorion Hotel",type:"Hotel",tier:"Mid",priceAED:390,note:"per room/night",pros:["Next to Sirkeci train station","Bosphorus views from upper floors","Family rooms available","Budget-friendly for location"],tags:["Budget-friendly","Views","Family"]},
+      {name:"Airbnb: Sirkeci Family Flat",type:"Airbnb",tier:"Value",priceAED:520,note:"whole apt/night · 3 bed",pros:["3 bedrooms in heart of old city","Walk to every major sight","Ferry to Kadıköy at end of street","Spacious for 6 people"],tags:["3 beds","Ultra central","Ferry access"]},
+      {name:"Eresma Hotel Istanbul",type:"Hotel",tier:"Value",priceAED:320,note:"per room/night",pros:["Cheapest decent hotel in the zone","Good location for sightseeing","Basic but clean and comfortable","Great breakfast value"],tags:["Budget","Clean","Central"]}
+    ]
+  },
+  {
+    id:"ortakoy",name:"Ortaköy & Bebek",
+    desc:"Bosphorus waterfront villages with the iconic Ortaköy Mosque, kumpir kiosks, upscale cafés and Istanbul's most romantic waterfront dining.",
+    vibe:"Romantic · Bosphorus · Upscale · Scenic",
+    hotels:[
+      {name:"Airbnb: Ortaköy Bosphorus Apt",type:"Airbnb",tier:"Luxury",priceAED:1100,note:"whole apt/night · 3 bed",pros:["Direct Bosphorus bridge views","Ortaköy mosque backdrop","3 bedrooms, luxury finishes","Walking to famous kumpir stalls"],tags:["Bosphorus view","3 beds","Iconic view"]},
+      {name:"Airbnb: Bebek Marina View",type:"Airbnb",tier:"Luxury",priceAED:980,note:"whole apt/night · 2 bed",pros:["Bebek marina right below","Most beautiful Bosphorus village","2 beds + sofabed","30 min to Sultanahmet by cab"],tags:["Marina view","2 beds","Upscale"]},
+      {name:"Radisson Blu Ortaköy",type:"Hotel",tier:"Mid-High",priceAED:680,note:"per room/night",pros:["Bosphorus-facing rooms","Right by Ortaköy Bridge","Family friendly","Pool and spa"],tags:["Bosphorus","Bridge view","Pool"]},
+      {name:"Airbnb: Arnavutköy Waterfront",type:"Airbnb",tier:"Mid-High",priceAED:860,note:"whole apt/night · 3 bed",pros:["Waterfront Ottoman wooden house","3 bedrooms, most unique stay","Walking to Bebek","Incredibly atmospheric"],tags:["Waterfront","3 beds","Unique"]}
+    ]
+  },
+  {
+    id:"sisli",name:"Şişli & Levent",
+    desc:"Modern business district with huge malls (Kanyon, Metrocity), quieter streets and easy metro access. Less touristy — good for a longer stay.",
+    vibe:"Modern · Business · Mall access · Quiet",
+    hotels:[
+      {name:"Wyndham Grand Istanbul",type:"Hotel",tier:"Mid-High",priceAED:660,note:"per room/night",pros:["Large modern hotel","Near Kanyon & Metrocity malls","Metro to everywhere","Family rooms available"],tags:["Modern","Mall nearby","Metro"]},
+      {name:"Radisson Blu Şişli",type:"Hotel",tier:"Mid",priceAED:520,note:"per room/night",pros:["Reliable chain hotel","Good breakfast buffet","Close to Mecidiyeköy metro","Easy airport access"],tags:["Reliable","Value","Metro"]},
+      {name:"Airbnb: Levent Modern Apt",type:"Airbnb",tier:"Mid",priceAED:580,note:"whole apt/night · 2 bed",pros:["Modern apartment complex","Kanyon mall 5 min walk","Metro to Sultanahmet in 20 min","Kids-friendly area, parks nearby"],tags:["Modern","Mall","Metro"]},
+      {name:"Point Hotel Taksim",type:"Hotel",tier:"Mid",priceAED:490,note:"per room/night",pros:["Well-located near Taksim","Contemporary design","Good value for the area","Rooftop bar"],tags:["Value","Design","Taksim"]}
+    ]
+  }
+];
+
+const attrCategories = [
+  {cat:"Mosques",emoji:"🕌",places:[
+    {name:"Hagia Sophia (Ayasofya)",area:"Sultanahmet",fee:"Free (mosque — requires modest dress)",feeAED:0,desc:"The greatest building in Istanbul — 6th century Byzantine cathedral turned Ottoman mosque. A non-negotiable first stop.",tip:"Arrive at 08:00 before crowds. Women need headscarf. Shoes off inside.",dur:"1–2 hrs",open:"Open 24/7, closes during prayer"},
+    {name:"Blue Mosque (Sultanahmet Camii)",area:"Sultanahmet",fee:"Free",feeAED:0,desc:"Six minarets, 20,000 hand-painted Iznik tiles. Closes during 5 daily prayers. Stunning interior.",tip:"Check prayer schedule online. Visit at dusk for golden light.",dur:"45 min",open:"Closes during prayer"},
+    {name:"Süleymaniye Mosque",area:"Fatih",fee:"Free",feeAED:0,desc:"Sinan's masterpiece and arguably more beautiful than Blue Mosque. Hilltop position with Golden Horn panorama.",tip:"Quieter than Sultanahmet mosques. Incredible views from the courtyard.",dur:"45 min",open:"Open daily"},
+    {name:"Ortaköy Mosque",area:"Ortaköy",fee:"Free",feeAED:0,desc:"Baroque mosque dramatically perched on the Bosphorus waterfront with the suspension bridge behind it. Best photo in Istanbul.",tip:"Go at sunset. Buy kumpir from the stalls outside.",dur:"20 min",open:"Open daily"}
+  ]},
+  {cat:"Palaces",emoji:"🏰",places:[
+    {name:"Topkapı Palace & Harem",area:"Sultanahmet",fee:"AED 75 palace / AED 45 harem",feeAED:120,desc:"Ottoman imperial palace ruling 600 years of empire. Treasury, Harem and incredible Bosphorus views. Allow 3–4 hours.",tip:"Book online — summer queues are 1+ hour without booking.",dur:"3–4 hrs",open:"9am–7pm, closed Tue"},
+    {name:"Dolmabahçe Palace",area:"Beşiktaş",fee:"AED 120 guided tour",feeAED:120,desc:"Europe's largest palace — 285 rooms, 46 halls, 600kg gold leaf ceiling. Over-the-top Ottoman baroque. Guide tours only.",tip:"Book morning session. Photography inside restricted.",dur:"2 hrs",open:"9am–5pm, closed Mon"},
+    {name:"Çırağan Palace",area:"Beşiktaş",fee:"Free to view exterior · Hotel guests only inside",feeAED:0,desc:"Last Ottoman palace on the Bosphorus, now the Kempinski Hotel. Walk the waterfront gardens.",tip:"Have afternoon tea at the Çırağan restaurant for access to the gardens.",dur:"30 min",open:"Exterior always open"},
+    {name:"Yıldız Palace",area:"Beşiktaş",fee:"AED 30",feeAED:30,desc:"Lesser-visited late Ottoman palace with a beautiful park. Quieter than Topkapı and Dolmabahçe.",tip:"Great for kids — large park to run around. Often missed by tourists.",dur:"1.5 hrs",open:"9am–5pm"}
+  ]},
+  {cat:"Museums",emoji:"🏛",places:[
+    {name:"Istanbul Archaeological Museums",area:"Sultanahmet",fee:"AED 50",feeAED:50,desc:"Three museums in one — finest ancient Near Eastern and Greek antiquities outside Athens and the British Museum. Often overlooked.",tip:"Free for children under 12. 3+ hours to do it justice.",dur:"2–3 hrs",open:"9am–7pm, closed Mon"},
+    {name:"Istanbul Modern",area:"Galataport",fee:"AED 55",feeAED:55,desc:"Turkey's leading modern art museum in a stunning Renzo Piano-designed building at Galataport. Excellent cafe with Bosphorus views.",tip:"Even if you skip the art, the cafe/restaurant terrace is worth the visit.",dur:"1.5 hrs",open:"10am–6pm, closed Mon"},
+    {name:"Pera Museum",area:"Beyoğlu",fee:"AED 45",feeAED:45,desc:"Ottoman-era building housing Orientalist paintings, Anatolian weights, and Suna-İnan Kıraç collection. Home of 'The Tortoise Trainer' by Osman Hamdi.",tip:"Combined ticket with other Pera museums saves money.",dur:"1.5 hrs",open:"10am–7pm, closed Mon"},
+    {name:"Museum of Turkish & Islamic Arts",area:"Sultanahmet",fee:"AED 40",feeAED:40,desc:"Finest collection of Islamic carpets, calligraphy and artifacts in the world. 16th-century Ibrahim Pasha Palace building.",tip:"Often empty compared to Topkapı — uncrowded and excellent.",dur:"1.5 hrs",open:"9am–7pm, closed Mon"}
+  ]},
+  {cat:"Towers & Views",emoji:"🗼",places:[
+    {name:"Galata Tower",area:"Karaköy",fee:"AED 120",feeAED:120,desc:"Medieval Genoese tower with 360° views. One of Istanbul's most iconic landmarks. Queue can be 1+ hour in summer.",tip:"Book online to skip queue. Sunrise is the best time — quiet and golden light.",dur:"45 min",open:"9am–10pm"},
+    {name:"Çamlıca Hill & Tower",area:"Asian Side",fee:"AED 30 tower, park free",feeAED:30,desc:"Istanbul's highest point with 360° panorama of the entire city, Bosphorus and beyond. New TV tower to visit.",tip:"Go at sunset. Combine with a Kadıköy visit across the strait.",dur:"1 hr",open:"9am–11pm"},
+    {name:"Sapphire Tower Observation Deck",area:"Levent",fee:"AED 55",feeAED:55,desc:"54th floor observation deck of Turkey's tallest building. Stunning 360° aerial view of modern Istanbul.",tip:"Great for kids — interactive exhibits on the observation floor.",dur:"1 hr",open:"10am–10pm"}
+  ]},
+  {cat:"Bazaars & Markets",emoji:"🛍",places:[
+    {name:"Grand Bazaar (Kapalıçarşı)",area:"Sultanahmet",fee:"Free entry",feeAED:0,desc:"One of the world's oldest and largest covered markets — 4,000 shops, 60 streets. Carpets, ceramics, jewellery, spices, leather.",tip:"Opens 08:30. Go early. First price is never final — negotiate everything.",dur:"2–3 hrs",open:"Mon–Sat 8:30am–7pm"},
+    {name:"Spice Bazaar (Mısır Çarşısı)",area:"Eminönü",fee:"Free entry",feeAED:0,desc:"16th-century L-shaped covered bazaar full of spices, dried fruit, lokum, saffron and Turkish tea. More manageable than Grand Bazaar.",tip:"Best for food souvenirs — spices, tea, lokum. The surrounding streets have better deals.",dur:"1 hr",open:"Mon–Sat 8am–7pm"},
+    {name:"Arasta Bazaar",area:"Sultanahmet",fee:"Free entry",feeAED:0,desc:"Ottoman market below the Blue Mosque — quieter, more authentic and less pushy than the Grand Bazaar.",tip:"Better quality ceramics and less aggressive sellers.",dur:"45 min",open:"Daily 9am–7pm"},
+    {name:"Kadıköy Produce Market",area:"Asian Side",fee:"Free",feeAED:0,desc:"Istanbul's best street food market — artisan cheese, olives, pastırma, fresh fruit, seafood and the city's most authentic atmosphere.",tip:"Go mid-morning. Sample everything before buying. Great for picnic supplies.",dur:"1 hr",open:"Daily 7am–8pm"}
+  ]},
+  {cat:"Malls & Shopping Streets",emoji:"🛒",places:[
+    {name:"Kanyon Mall",area:"Levent",fee:"Free entry",feeAED:0,desc:"Istanbul's most architecturally stunning mall — an open-air canyon design with international brands, great restaurants and a rooftop cinema.",tip:"Starbucks Reserve on the top floor has incredible views. Also has a Whole Foods-style supermarket.",dur:"2–3 hrs",open:"10am–10pm"},
+    {name:"İstinye Park",area:"Sarıyer",fee:"Free entry",feeAED:0,desc:"Open-air luxury mall with high-end international brands (Louis Vuitton, Chanel, Gucci) and an excellent food hall.",tip:"Outdoor section is beautiful. Good food court for families.",dur:"2–3 hrs",open:"10am–10pm"},
+    {name:"Istiklal Avenue",area:"Beyoğlu",fee:"Free",feeAED:0,desc:"Istanbul's famous 4km pedestrian shopping street with 3 million daily visitors — bookshops, boutiques, churches, bakeries and the red tram.",tip:"Walk the whole thing. Side streets off İstiklal have the best independent shops.",dur:"2 hrs walking",open:"Always open"},
+    {name:"Abdi İpekçi Street",area:"Nişantaşı",fee:"Free",feeAED:0,desc:"Istanbul's answer to Bond Street — Hermès, Burberry, Giorgio Armani. The most upscale shopping street in Turkey.",tip:"Window shopping is free. Combine with Nişantaşı patisseries for afternoon tea.",dur:"1 hr",open:"10am–8pm"},
+    {name:"Bağdat Avenue",area:"Asian Side · Kadıköy",fee:"Free",feeAED:0,desc:"8km-long tree-lined boulevard on the Asian side — local boutiques, cafés and a much more relaxed shopping pace than the European side.",tip:"Best visited by bus from Kadıköy. End at Suadiye for sunset by the Marmara Sea.",dur:"2–3 hrs",open:"10am–9pm"}
+  ]},
+  {cat:"Other Experiences",emoji:"⚓",places:[
+    {name:"Basilica Cistern",area:"Sultanahmet",fee:"AED 100",feeAED:100,desc:"6th-century underground Byzantine cistern with atmospheric lighting, 336 columns and the famous Medusa head pillars. Kids love it.",tip:"Cool (literally) escape from August heat. Reopened after major restoration in 2022.",dur:"45 min",open:"9am–10pm"},
+    {name:"Bosphorus Ferry (Public)",area:"Eminönü",fee:"AED 15 (₺40)",feeAED:15,desc:"The best AED 15 you'll spend in Istanbul. Public commuter ferry from Eminönü to Üsküdar — 20 min across the Bosphorus.",tip:"Buy an Istanbulkart. Take the ferry at golden hour for photos.",dur:"20 min",open:"Every 15–20 min"},
+    {name:"Miniaturk",area:"Golden Horn",fee:"AED 30 adults / AED 20 kids",feeAED:30,desc:"Outdoor park with 1:25 scale models of Turkey's greatest monuments. Genuinely excellent for children 4–12.",tip:"Best with kids. Very educational and interactive. Go morning before heat.",dur:"2 hrs",open:"9am–7pm"},
+    {name:"Chora Church (Kariye Mosque)",area:"Balat / Edirnekapı",fee:"Free",feeAED:0,desc:"14th-century Byzantine church with the most extraordinary mosaics and frescoes in Istanbul. Often overlooked for Hagia Sophia.",tip:"Combine with Balat neighbourhood walk. Far less crowded than Hagia Sophia.",dur:"45 min",open:"9am–5pm"}
+  ]}
+];
+
+const daytrips = [
+  {name:"Princes' Islands (Büyükada)",dist:"1.5 hrs ferry",costAED:[75,110],transport:["Ferry from Kabataş pier","UDO or IDO ferry lines"],beauty:9,nature:8,access:9,crowd:7,desc:"Car-free islands in the Sea of Marmara. Victorian mansions, horse-drawn carriages, rocky swimming beaches and excellent fish restaurants. Büyükada is the largest and most popular.",tip:"Take the 09:00 ferry to arrive before the day crowd. Rent bikes (AED 40/hr) or horse carriage. Swim at Yörük Ali beach. Last ferry back ~20:00."},
+  {name:"Balat & Fener Walk",dist:"30 min by tram/bus",costAED:[5,20],transport:["T1 tram to Atatürk Bridge","Then walk or bus along Golden Horn"],beauty:9,nature:5,access:8,crowd:5,desc:"Istanbul's most photogenic neighbourhood — colourful Ottoman Greek houses, antique shops, Chora Church mosaics, and an emerging café scene. The best urban wander in the city.",tip:"Go on a weekday morning. Start at Fener Greek School, walk through Balat alleys, end with coffee at a rooftop café. Combine with a Chora Church visit."},
+  {name:"Bursa (Ottoman Capital)",dist:"2.5 hrs ferry+bus",costAED:[185,250],transport:["Ferry to Mudanya from Yenikapı","Bus from Mudanya to Bursa","OR direct bus from Esenler"],beauty:8,nature:8,access:8,crowd:7,desc:"Turkey's first Ottoman capital with the Grand Mosque (Ulu Cami), silk bazaars, Uludağ mountain cable car and the original İskender kebap. Full day minimum.",tip:"The ferry+bus via Mudanya is scenic and enjoyable. Ulu Cami mosque is stunning. İskender kebap for lunch (Kayhan Restaurant). Cable car to Uludağ for mountain views."},
+  {name:"Şile & Black Sea Coast",dist:"1.5–2 hrs bus",costAED:[60,100],transport:["Bus from Üsküdar pier","Departs every 30 min"],beauty:9,nature:8,access:7,crowd:6,desc:"Sandy Black Sea beaches, a 1,000-year-old lighthouse and Istanbul's summer coastal escape. Şile is great for families. Add Ağva for a river-mouth swimming adventure.",tip:"Go early on a weekday — weekends get very busy with locals. Şile Castle is free to explore. Great fresh fish on the seafront."},
+  {name:"Sapanca Lake",dist:"2 hrs train",costAED:[75,120],transport:["Train from Haydarpaşa","Or bus from Harem terminal"],beauty:8,nature:9,access:8,crowd:5,desc:"Emerald mountain lake surrounded by forests. Popular with Istanbul locals on weekends — beautiful and accessible. Boat hire, forest trails and local tea houses.",tip:"Weekday only in summer. Rent a rowing boat (AED 40/hr). Try fresh trout at a lakeside restaurant."},
+  {name:"Edirne",dist:"2.5 hrs bus",costAED:[180,230],transport:["Direct bus from Esenler Otogar","Runs hourly"],beauty:8,nature:6,access:8,crowd:6,desc:"Turkey's European city with the Selimiye Mosque (UNESCO, considered finer than Blue Mosque), a thriving food scene and a much slower pace than Istanbul.",tip:"Full day needed. Selimiye Mosque is the centrepiece — magnificent interior. Try Edirne liver (ciğer tava) for lunch. Famous for its baklava, too."},
+  {name:"Polonezköy Forest Village",dist:"45 min minibus",costAED:[40,70],transport:["Minibus from Beykoz (Asian side)","Best by taxi or rental car"],beauty:8,nature:9,access:7,crowd:4,desc:"A Polish village in the forests northeast of Istanbul — lush greenery, farm restaurants serving Polish-Turkish food and hiking trails. The best escape from the city heat.",tip:"Mid-week only. Bring insect repellent. Excellent for kids — farm animals and picnic areas. Lunch at one of the forest restaurants."},
+  {name:"Abant Lake",dist:"2.5 hrs bus/car",costAED:[50,120],transport:["Bus from Bolu Otogar","Best by rental car"],beauty:9,nature:10,access:7,crowd:6,desc:"Crater lake in pine forests at 1,328m altitude — cooler by 8°C than Istanbul in August. Walking trails, crystal water and mountain restaurants. Stunning.",tip:"Best by rental car. Pack a picnic. Water temperature is refreshing in August. The drive through the forest is beautiful."},
+  {name:"Şarköy (Thrace Wine Region)",dist:"3 hrs bus",costAED:[180,260],transport:["Bus from Esenler Otogar","Limited service — book ahead"],beauty:7,nature:8,access:6,crowd:3,desc:"Turkey's best wine region on the Thracian coast of the Marmara Sea — vineyards, wineries, local fish and completely off the tourist map. Very authentic.",tip:"Best for adults. Contact Doluca or Suvla winery for tours. Bring a cooler for wine purchases."}
+];
+
+const foodData = [
+  {cat:"Fine Dining",emoji:"🍽",places:[
+    {name:"Mikla",loc:"Beyoğlu · Marmara Pera rooftop",desc:"Michelin-starred Nordic-Anatolian by chef Mehmet Gürs. The most spectacular Istanbul rooftop view. Book 6–8 weeks ahead for August.",cost:"$$$$$",ratings:{cost:2,quality:10,view:10,vibe:10}},
+    {name:"Turk Fatih Tutak",loc:"Nişantaşı",desc:"2-Michelin star. Turkey's most celebrated restaurant — avant-garde Anatolian cuisine. The pinnacle of Istanbul fine dining.",cost:"$$$$$",ratings:{cost:1,quality:10,view:5,vibe:10}},
+    {name:"Neolokal",loc:"Beyoğlu · SALT Galata",desc:"Modern Anatolian tasting menus in a historic bank building. Forgotten Anatolian ingredients, stunning space.",cost:"$$$$",ratings:{cost:2,quality:10,view:7,vibe:9}},
+    {name:"Nicole Restaurant",loc:"Taksim · Tom Tom Suites",desc:"French-Turkish fine dining with Bosphorus views from a townhouse terrace. Excellent wine list.",cost:"$$$$",ratings:{cost:3,quality:9,view:9,vibe:9}}
+  ]},
+  {cat:"Casual Turkish",emoji:"🥙",places:[
+    {name:"Çiya Sofrası",loc:"Kadıköy",desc:"The most authentic regional Turkish cooking in Istanbul. Legendary among foodies. Different Anatolian dishes change daily.",cost:"$$",ratings:{cost:8,quality:10,view:4,vibe:8}},
+    {name:"Karaköy Lokantası",loc:"Karaköy",desc:"Old-school Istanbul lokanta with gorgeous tiled interior. Classic dishes perfectly executed.",cost:"$$",ratings:{cost:7,quality:9,view:5,vibe:9}},
+    {name:"Hamdi Restaurant",loc:"Eminönü rooftop",desc:"Southeastern kebabs and lahmacun with rooftop terrace and incredible Golden Horn views.",cost:"$$$",ratings:{cost:5,quality:8,view:9,vibe:8}},
+    {name:"Pandeli",loc:"Spice Bazaar entrance",desc:"Istanbul's oldest restaurant (1901). Traditional Ottoman dishes in a beautiful tiled room.",cost:"$$$",ratings:{cost:5,quality:8,view:6,vibe:10}}
+  ]},
+  {cat:"Seafood",emoji:"🐟",places:[
+    {name:"Balıkçı Sabahattin",loc:"Sultanahmet garden",desc:"Istanbul's most famous traditional meyhane. Freshest fish, courtyard setting. Cash only. Book ahead.",cost:"$$$$",ratings:{cost:4,quality:10,view:6,vibe:10}},
+    {name:"Poseidon Bebek",loc:"Bebek · Bosphorus waterfront",desc:"Right on the water in Bebek village. Brilliant fresh fish and stunning views.",cost:"$$$$",ratings:{cost:3,quality:9,view:10,vibe:9}},
+    {name:"Tarihi Karaköy Balık Ekmek",loc:"Karaköy waterfront",desc:"The legendary fish sandwich — grilled fish in bread right on the Golden Horn. Istanbul rite of passage.",cost:"$",ratings:{cost:10,quality:8,view:8,vibe:9}}
+  ]},
+  {cat:"Street Food & Fast Food",emoji:"🌯",places:[
+    {name:"Dürümcü Emmi",loc:"Beşiktaş",desc:"The dürüm wrap to end all wraps. Grilled lamb in lavash. Queue always long but always worth it.",cost:"$",ratings:{cost:10,quality:9,view:3,vibe:8}},
+    {name:"Simit Sarayı",loc:"Citywide",desc:"Istanbul's best simit (sesame ring) chain. Morning simit + white cheese + çay = quintessential Istanbul breakfast.",cost:"$",ratings:{cost:10,quality:8,view:5,vibe:7}},
+    {name:"İskender Kebap",loc:"Sultanahmet & Beyoğlu",desc:"Döner over pide bread, doused in butter and tomato sauce. Istanbul's most satisfying lunch.",cost:"$$",ratings:{cost:7,quality:9,view:4,vibe:7}},
+    {name:"Lahmacun (Turkish pizza)",loc:"Any local fırın bakery",desc:"Thin flatbread with minced meat topping — rolled up with parsley and lemon. Best cheap meal in Turkey.",cost:"$",ratings:{cost:10,quality:9,view:3,vibe:8}}
+  ]},
+  {cat:"Cafés & Coffee",emoji:"☕",places:[
+    {name:"Kronotrop",loc:"Beyoğlu & Karaköy",desc:"Istanbul's best specialty roaster. Third-wave quality with minimalist spaces.",cost:"$$",ratings:{cost:7,quality:10,view:6,vibe:9}},
+    {name:"Petra Roasting Co.",loc:"Karaköy",desc:"Small-batch roaster in a gorgeous stone building. Best pour-overs in the city.",cost:"$$",ratings:{cost:7,quality:9,view:6,vibe:9}},
+    {name:"Mandabatmaz",loc:"Beyoğlu · tiny alley",desc:"Legendary thick Turkish coffee standing room only. Iconic.",cost:"$",ratings:{cost:9,quality:10,view:4,vibe:10}},
+    {name:"Karabatak",loc:"Cihangir",desc:"Beloved by Istanbul's creative class. Great breakfasts and relaxed bohemian vibe.",cost:"$$",ratings:{cost:7,quality:8,view:5,vibe:9}}
+  ]},
+  {cat:"Desserts & Sweets",emoji:"🍮",places:[
+    {name:"Karaköy Güllüoğlu",loc:"Karaköy",desc:"The city's most celebrated baklava. Fresh pistachio pulled from the oven all day. Non-negotiable.",cost:"$",ratings:{cost:9,quality:10,view:4,vibe:8}},
+    {name:"Hafız Mustafa 1864",loc:"Sultanahmet & Sirkeci",desc:"Most famous sweet shop in Istanbul — lokum, baklava, dondurma, künefe. Beautifully designed.",cost:"$$",ratings:{cost:7,quality:9,view:6,vibe:9}},
+    {name:"Saray Muhallebicisi",loc:"Beyoğlu citywide",desc:"Best milk pudding (muhallebi) and tavuk göğsü (chicken breast pudding). Cheap and delicious.",cost:"$",ratings:{cost:10,quality:8,view:4,vibe:7}},
+    {name:"Dondurma street vendors",loc:"Taksim & Sultanahmet",desc:"Theatrical Turkish ice cream — stretchy, chewy, served with a magic trick. Kids absolutely love it.",cost:"$",ratings:{cost:10,quality:8,view:5,vibe:10}}
+  ]}
+];
+
+const dxbFlights = [
+  {airline:"Turkish Airlines",type:"Return · Direct both ways · DXB↔IST",priceAED:5300,note:"per person return · ~AED 31,800 for 6 pax",details:"Daily DXB→IST departures · 5hr each way · Full-service · Book direct or via Wego/Skyscanner"},
+  {airline:"Emirates",type:"Return · Direct both ways · DXB↔IST",priceAED:5700,note:"per person return · premium carrier",details:"Multiple daily · 4h50m each way · Excellent family service · Business class from AED 18,000 return"},
+  {airline:"flydubai",type:"Return · Direct · DXB↔SAW",priceAED:3600,note:"per person return · budget option · arrives Sabiha (SAW)",details:"Budget carrier · Check bag fees separately · SAW airport = 1hr from old city · Saves ~AED 1,700/person"},
+  {airline:"Air Arabia / Pegasus",type:"Return · 1 stop via Sharjah",priceAED:2800,note:"per person return · cheapest · via connection",details:"Via Sharjah or Antalya · Add 2–4 hours each way · Not ideal with young child but saves ~AED 2,500/person"}
+];
+
+const dfwFlights = [
+  {airline:"Turkish Airlines",type:"Return · Nonstop DFW↔IST",priceAED:6600,note:"~$1,800 per person return",details:"Only nonstop option · 11h55m each way · Daily at 21:40 outbound · Best in-flight food/entertainment on this route"},
+  {airline:"Qatar Airways",type:"Return · 1 stop via DOH",priceAED:5500,note:"~$1,500 per person return",details:"Via Doha (2–4hr layover) · Excellent service, competitive price · Often $300–400 cheaper than direct TK"},
+  {airline:"Lufthansa/KLM",type:"Return · 1 stop via FRA or AMS",priceAED:5900,note:"~$1,600 per person return",details:"Via Frankfurt or Amsterdam · Good connections · European stopover possible with open-jaw ticket"},
+  {airline:"American Airlines",type:"Return · 1 stop · codeshare",priceAED:7300,note:"~$2,000 per person · use miles if possible",details:"Via London Heathrow (BA codeshare) · Check AA miles — this route has good redemptions at 60,000–80,000 miles"}
+];
+
+// ══════════════════════════════════════════
+// ITINERARY DATA (LOW / MID / HIGH)
+// ══════════════════════════════════════════
+
+const itinDays = [
+  {date:"Wed Jul 29",title:"Arrival",sub:"Check in · First Turkish tea · Orientation walk",
+    low:{dayBudget:"AED 180",hotel:"Sirkeci budget hotel",activities:[
+      {time:"Varies",act:"Arrive IST · Havaist bus to Taksim",note:"AED 130 pp bus — skip the taxi",cost:"AED 130",def:true},
+      {time:"Evening",act:"Walk neighbourhood + simit from street stall",note:"Free walk, AED 5 simit",cost:"AED 25",def:true},
+      {time:"Dinner",act:"Köfte at a local lokanta near hotel",note:"AED 35/person",cost:"AED 210",def:true}
+    ]},
+    mid:{dayBudget:"AED 380",hotel:"Seven Hills or Sura Hagia Sophia",activities:[
+      {time:"Varies",act:"Arrive IST · Havaist bus to hotel",note:"AED 130 pp bus",cost:"AED 780",def:true},
+      {time:"Evening",act:"Walk Sultanahmet at sunset",note:"Free",cost:"Free",def:true},
+      {time:"Dinner",act:"Hamdi Restaurant rooftop — first night dinner",note:"AED 120/person",cost:"AED 720",def:true}
+    ]},
+    high:{dayBudget:"AED 1,100",hotel:"Four Seasons Sultanahmet or Conrad",activities:[
+      {time:"Varies",act:"Arrive IST · Private transfer to hotel",note:"AED 370 private car",cost:"AED 370",def:true},
+      {time:"Evening",act:"Hotel terrace welcome drinks",note:"Hotel bar",cost:"AED 300",def:true},
+      {time:"Dinner",act:"Hotel restaurant or Karaköy Lokantası",note:"AED 180/person",cost:"AED 1,080",def:true}
+    ]}
+  },
+  {date:"Thu Jul 30",title:"Old City: The Big Three",sub:"Hagia Sophia · Blue Mosque · Basilica Cistern",
+    low:{dayBudget:"AED 280",activities:[
+      {time:"08:00",act:"Hagia Sophia — arrive at opening",note:"Free entry — arrive early",cost:"Free",def:true},
+      {time:"09:30",act:"Blue Mosque",note:"Free entry",cost:"Free",def:true},
+      {time:"11:00",act:"Basilica Cistern",note:"AED 100/person",cost:"AED 600",def:true},
+      {time:"13:00",act:"Lunch: Simit + börek from bakery",note:"AED 20/person",cost:"AED 120",def:true},
+      {time:"15:00",act:"Grand Bazaar browse",note:"Free entry — just window shop",cost:"Free",def:false},
+      {time:"19:00",act:"Dinner: local kebab house",note:"AED 40/person",cost:"AED 240",def:true}
+    ]},
+    mid:{dayBudget:"AED 680",activities:[
+      {time:"08:00",act:"Hagia Sophia + Blue Mosque",note:"Free entry",cost:"Free",def:true},
+      {time:"11:00",act:"Basilica Cistern",note:"AED 100/person",cost:"AED 600",def:true},
+      {time:"13:00",act:"Lunch: Tarihi Sultanahmet Köftecisi",note:"AED 55/person",cost:"AED 330",def:true},
+      {time:"15:00",act:"Grand Bazaar shopping",note:"Budget AED 200 for souvenirs",cost:"AED 200",def:false},
+      {time:"17:00",act:"Süleymaniye Mosque",note:"Free",cost:"Free",def:true},
+      {time:"19:30",act:"Dinner: Karaköy Lokantası",note:"AED 95/person",cost:"AED 570",def:true}
+    ]},
+    high:{dayBudget:"AED 1,600",activities:[
+      {time:"08:00",act:"Private guide: Hagia Sophia + Blue Mosque",note:"Private guide AED 700 for group",cost:"AED 700",def:true},
+      {time:"11:00",act:"Basilica Cistern skip-the-line",note:"AED 100/person",cost:"AED 600",def:true},
+      {time:"13:00",act:"Lunch: Pandeli (Ottoman restaurant 1901)",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"15:00",act:"Grand Bazaar private shopping tour",note:"AED 500 guide",cost:"AED 500",def:false},
+      {time:"19:30",act:"Dinner: Nicole Restaurant rooftop",note:"AED 200/person",cost:"AED 1,200",def:true}
+    ]}
+  },
+  {date:"Fri Jul 31",title:"Topkapı Palace & Bosphorus Ferry",sub:"Ottoman treasury · Spice Bazaar · Cross to Asia",
+    low:{dayBudget:"AED 380",activities:[
+      {time:"08:30",act:"Topkapı Palace (no Harem)",note:"AED 75/person entry",cost:"AED 450",def:true},
+      {time:"12:00",act:"Fish sandwich at Eminönü pier",note:"AED 22/person",cost:"AED 132",def:true},
+      {time:"13:30",act:"Spice Bazaar wander",note:"Free entry · buy tea & spices",cost:"AED 100",def:true},
+      {time:"15:00",act:"Public Bosphorus ferry to Kadıköy",note:"AED 7 Istanbulkart",cost:"AED 42",def:true},
+      {time:"16:30",act:"Kadıköy market wander",note:"Free",cost:"Free",def:true},
+      {time:"19:00",act:"Dinner: Çiya Sofrası Kadıköy",note:"AED 70/person",cost:"AED 420",def:true}
+    ]},
+    mid:{dayBudget:"AED 900",activities:[
+      {time:"08:30",act:"Topkapı Palace + Harem",note:"AED 120/person total",cost:"AED 720",def:true},
+      {time:"12:30",act:"Lunch at Gulhane Park + fish sandwich",note:"AED 35/person",cost:"AED 210",def:true},
+      {time:"14:00",act:"Spice Bazaar shopping",note:"Budget AED 150",cost:"AED 150",def:true},
+      {time:"15:30",act:"Ferry to Kadıköy · explore",note:"AED 15 pp",cost:"AED 90",def:true},
+      {time:"19:00",act:"Dinner: Çiya Sofrası",note:"AED 75/person",cost:"AED 450",def:true}
+    ]},
+    high:{dayBudget:"AED 1,900",activities:[
+      {time:"08:30",act:"Topkapı Palace + Harem skip-the-line",note:"AED 120/person · pre-booked",cost:"AED 720",def:true},
+      {time:"11:30",act:"Lunch: Hamdi rooftop",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"14:00",act:"Spice Bazaar + Arasta Bazaar",note:"Budget AED 400",cost:"AED 400",def:false},
+      {time:"15:30",act:"Private Bosphorus boat cruise (2hrs)",note:"AED 700 private chartered boat",cost:"AED 700",def:true},
+      {time:"19:30",act:"Dinner: Poseidon Restaurant Bebek",note:"AED 220/person",cost:"AED 1,320",def:true}
+    ]}
+  },
+  {date:"Sat Aug 1",title:"Princes' Islands Day Trip",sub:"Ferry · bikes · swimming · fish lunch",
+    low:{dayBudget:"AED 350",activities:[
+      {time:"09:00",act:"Ferry to Büyükada from Kabataş",note:"AED 75 return pp",cost:"AED 450",def:true},
+      {time:"11:00",act:"Bike rental for 3 hours",note:"AED 40/hr/person",cost:"AED 720",def:true},
+      {time:"13:00",act:"Swim at Yörük Ali beach",note:"Free",cost:"Free",def:true},
+      {time:"14:00",act:"Lunch: simple seafront fish place",note:"AED 60/person",cost:"AED 360",def:true},
+      {time:"16:30",act:"Return ferry",note:"Included in return ticket",cost:"AED 0",def:true}
+    ]},
+    mid:{dayBudget:"AED 600",activities:[
+      {time:"09:00",act:"Ferry to Büyükada",note:"AED 110 return pp",cost:"AED 660",def:true},
+      {time:"11:00",act:"Bikes + horse carriage for the child",note:"AED 40 bike + AED 200 carriage for 3",cost:"AED 740",def:true},
+      {time:"13:30",act:"Lunch: seafront restaurant",note:"AED 90/person",cost:"AED 540",def:true},
+      {time:"15:00",act:"Swim + relax",note:"Free",cost:"Free",def:true},
+      {time:"17:00",act:"Return ferry",note:"Included",cost:"AED 0",def:true}
+    ]},
+    high:{dayBudget:"AED 900",activities:[
+      {time:"08:30",act:"Private boat charter to Princes' Islands",note:"AED 1,800 private charter, full day",cost:"AED 1,800",def:true},
+      {time:"12:00",act:"Lunch: best fish restaurant on the island",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"15:00",act:"Swim from private boat",note:"Included in charter",cost:"Free",def:true},
+      {time:"18:00",act:"Return by private boat with sunset",note:"Included",cost:"AED 0",def:true}
+    ]}
+  },
+  {date:"Sun Aug 2",title:"Beyoğlu, Galata & Karaköy",sub:"Coffee · tower · Istiklal · baklava",
+    low:{dayBudget:"AED 280",activities:[
+      {time:"09:00",act:"Turkish breakfast at local café",note:"AED 45/person",cost:"AED 270",def:true},
+      {time:"10:30",act:"Galata Tower",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"12:00",act:"Istiklal Avenue stroll",note:"Free",cost:"Free",def:true},
+      {time:"13:30",act:"Dürüm wrap lunch",note:"AED 25/person",cost:"AED 150",def:true},
+      {time:"15:00",act:"Güllüoğlu baklava — Karaköy",note:"AED 40/person",cost:"AED 240",def:true},
+      {time:"19:00",act:"Dinner: lahmacun restaurant",note:"AED 35/person",cost:"AED 210",def:true}
+    ]},
+    mid:{dayBudget:"AED 700",activities:[
+      {time:"09:00",act:"Full Turkish breakfast (kahvaltı)",note:"AED 75/person",cost:"AED 450",def:true},
+      {time:"10:30",act:"Galata Tower skip-the-line",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"12:00",act:"Istiklal + Balat wander",note:"Free",cost:"Free",def:true},
+      {time:"13:30",act:"Lunch: İskender kebap",note:"AED 70/person",cost:"AED 420",def:true},
+      {time:"16:00",act:"Güllüoğlu + Hafız Mustafa",note:"AED 70/person",cost:"AED 420",def:true},
+      {time:"19:30",act:"Dinner: rooftop restaurant Beyoğlu",note:"AED 120/person",cost:"AED 720",def:true}
+    ]},
+    high:{dayBudget:"AED 1,700",activities:[
+      {time:"09:00",act:"Breakfast at a Nişantaşı patisserie",note:"AED 95/person",cost:"AED 570",def:true},
+      {time:"10:30",act:"Galata Tower first entry",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"13:00",act:"Lunch at Istanbul Modern café",note:"AED 110/person",cost:"AED 660",def:true},
+      {time:"15:00",act:"Specialty coffee at Kronotrop",note:"AED 35/person",cost:"AED 210",def:true},
+      {time:"16:30",act:"Pera Museum",note:"AED 45/person",cost:"AED 270",def:false},
+      {time:"20:00",act:"Dinner: Mikla (book well ahead)",note:"AED 450/person",cost:"AED 2,700",def:true}
+    ]}
+  },
+  {date:"Mon Aug 3",title:"Bosphorus Day",sub:"Dolmabahçe Palace · Ortaköy · Ferry cruise",
+    low:{dayBudget:"AED 360",activities:[
+      {time:"09:30",act:"Walk to Ortaköy Mosque",note:"Free",cost:"Free",def:true},
+      {time:"10:30",act:"Ortaköy kumpir lunch",note:"AED 35/person",cost:"AED 210",def:true},
+      {time:"12:00",act:"Public Bosphorus ferry tour from Eminönü",note:"AED 55/person return",cost:"AED 330",def:true},
+      {time:"15:00",act:"Beşiktaş fish market browse",note:"Free",cost:"Free",def:true},
+      {time:"19:00",act:"Dinner: local meyhane in Beşiktaş",note:"AED 65/person",cost:"AED 390",def:true}
+    ]},
+    mid:{dayBudget:"AED 1,000",activities:[
+      {time:"09:30",act:"Dolmabahçe Palace tour",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"12:00",act:"Ortaköy kumpir + mosque photos",note:"AED 35 kumpir",cost:"AED 210",def:true},
+      {time:"14:00",act:"Bosphorus tour ferry",note:"AED 55/person",cost:"AED 330",def:true},
+      {time:"19:00",act:"Dinner: Poseidon Restaurant Bebek",note:"AED 220/person",cost:"AED 1,320",def:true}
+    ]},
+    high:{dayBudget:"AED 2,400",activities:[
+      {time:"09:30",act:"Dolmabahçe Palace VIP tour",note:"AED 120 + private guide AED 700",cost:"AED 1,420",def:true},
+      {time:"12:00",act:"Lunch: Beşiktaş waterfront restaurant",note:"AED 150/person",cost:"AED 900",def:true},
+      {time:"14:30",act:"Private Bosphorus yacht cruise (3hrs)",note:"AED 2,500 private boat",cost:"AED 2,500",def:true},
+      {time:"20:00",act:"Dinner: Çırağan Palace terrace",note:"AED 350/person",cost:"AED 2,100",def:true}
+    ]}
+  },
+  {date:"Tue Aug 4",title:"Turkish Bath & Local Day",sub:"Hammam · Süleymaniye · evening meyhane",
+    low:{dayBudget:"AED 450",activities:[
+      {time:"10:00",act:"Çemberlitaş Hamamı basic service",note:"AED 200/person",cost:"AED 1,200",def:true},
+      {time:"13:00",act:"Lunch: lahmacun near Beyazıt",note:"AED 25/person",cost:"AED 150",def:true},
+      {time:"15:00",act:"Süleymaniye Mosque + hilltop view",note:"Free",cost:"Free",def:true},
+      {time:"17:00",act:"Balat neighbourhood stroll",note:"Free",cost:"Free",def:false},
+      {time:"19:00",act:"Dinner: local Fatih kebab house",note:"AED 45/person",cost:"AED 270",def:true}
+    ]},
+    mid:{dayBudget:"AED 850",activities:[
+      {time:"10:00",act:"Çemberlitaş Hamamı full scrub",note:"AED 300/person",cost:"AED 1,800",def:true},
+      {time:"13:00",act:"Lunch: Pandeli (Spice Bazaar)",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"15:00",act:"Süleymaniye Mosque",note:"Free",cost:"Free",def:true},
+      {time:"17:00",act:"Chora Church (Kariye Mosque)",note:"Free",cost:"Free",def:true},
+      {time:"20:00",act:"Dinner: Asmalımescit meyhane",note:"AED 130/person",cost:"AED 780",def:true}
+    ]},
+    high:{dayBudget:"AED 2,100",activities:[
+      {time:"10:00",act:"Cağaloğlu Hamamı VIP private session",note:"AED 700/person full experience",cost:"AED 4,200",def:true},
+      {time:"13:30",act:"Lunch: Neolokal",note:"AED 200/person",cost:"AED 1,200",def:true},
+      {time:"16:00",act:"Museum of Turkish & Islamic Arts",note:"AED 40/person",cost:"AED 240",def:false},
+      {time:"20:30",act:"Dinner: fine dining in Nişantaşı",note:"AED 300/person",cost:"AED 1,800",def:true}
+    ]}
+  },
+  {date:"Wed Aug 5",title:"Day Trip: Princes' Islands or Bursa",sub:"Choose your adventure outside Istanbul",
+    low:{dayBudget:"AED 250",activities:[
+      {time:"08:30",act:"Bus to Şile (Black Sea beaches)",note:"AED 60 return bus",cost:"AED 360",def:true},
+      {time:"11:00",act:"Beach day at Şile",note:"Free beach",cost:"Free",def:true},
+      {time:"13:00",act:"Local fish lunch",note:"AED 55/person",cost:"AED 330",def:true},
+      {time:"17:00",act:"Return bus",note:"Included",cost:"AED 0",def:true}
+    ]},
+    mid:{dayBudget:"AED 600",activities:[
+      {time:"08:00",act:"Ferry to Bursa via Mudanya",note:"AED 185 return pp",cost:"AED 1,110",def:true},
+      {time:"11:00",act:"Ulu Cami Grand Mosque",note:"Free",cost:"Free",def:true},
+      {time:"13:00",act:"İskender kebap lunch in Bursa",note:"AED 70/person",cost:"AED 420",def:true},
+      {time:"15:00",act:"Uludağ cable car",note:"AED 110 return",cost:"AED 660",def:false},
+      {time:"19:00",act:"Return + late dinner in Istanbul",note:"AED 70/person",cost:"AED 420",def:true}
+    ]},
+    high:{dayBudget:"AED 1,200",activities:[
+      {time:"08:30",act:"Private car to Bursa (scenic drive)",note:"AED 1,500 private car day",cost:"AED 1,500",def:true},
+      {time:"11:00",act:"Grand Mosque + Silk Bazaar",note:"Free",cost:"Free",def:true},
+      {time:"13:00",act:"Lunch: top Bursa restaurant",note:"AED 120/person",cost:"AED 720",def:true},
+      {time:"15:30",act:"Uludağ + Mount panorama",note:"AED 110 pp cable car",cost:"AED 660",def:true},
+      {time:"20:00",act:"Return + hotel dinner",note:"Hotel restaurant",cost:"AED 900",def:true}
+    ]}
+  },
+  {date:"Thu Aug 6",title:"Museums & Culture",sub:"Archaeological Museum · Istanbul Modern · Pera",
+    low:{dayBudget:"AED 300",activities:[
+      {time:"09:00",act:"Istanbul Archaeological Museums",note:"AED 50/person — free for kids",cost:"AED 250",def:true},
+      {time:"12:00",act:"Lunch: simit & street food",note:"AED 20/person",cost:"AED 120",def:true},
+      {time:"14:00",act:"Pera Museum",note:"AED 45/person",cost:"AED 270",def:false},
+      {time:"17:00",act:"Galata Bridge walk",note:"Free",cost:"Free",def:true},
+      {time:"19:00",act:"Dinner: köfte near Galata",note:"AED 45/person",cost:"AED 270",def:true}
+    ]},
+    mid:{dayBudget:"AED 700",activities:[
+      {time:"09:00",act:"Istanbul Archaeological Museums",note:"AED 50/person",cost:"AED 300",def:true},
+      {time:"12:30",act:"Lunch: Karaköy Lokantası",note:"AED 90/person",cost:"AED 540",def:true},
+      {time:"14:30",act:"Istanbul Modern (Galataport)",note:"AED 55/person",cost:"AED 330",def:true},
+      {time:"17:00",act:"Specialty coffee at Kronotrop",note:"AED 30/person",cost:"AED 180",def:true},
+      {time:"19:30",act:"Dinner: meyhane Beyoğlu",note:"AED 120/person",cost:"AED 720",def:true}
+    ]},
+    high:{dayBudget:"AED 1,600",activities:[
+      {time:"09:00",act:"Private museum tour (guide)",note:"AED 700 private art guide",cost:"AED 700",def:true},
+      {time:"13:00",act:"Lunch at Istanbul Modern restaurant",note:"AED 140/person",cost:"AED 840",def:true},
+      {time:"15:00",act:"Pera Museum",note:"AED 45/person",cost:"AED 270",def:true},
+      {time:"17:30",act:"Rooftop cocktails",note:"AED 80/person",cost:"AED 480",def:false},
+      {time:"20:00",act:"Fine dining: Neolokal or similar",note:"AED 280/person",cost:"AED 1,680",def:true}
+    ]}
+  },
+  {date:"Fri Aug 7",title:"Kadıköy & Asian Side",sub:"Ferry · local market · Moda · sunset view",
+    low:{dayBudget:"AED 250",activities:[
+      {time:"09:00",act:"Ferry from Eminönü to Kadıköy",note:"AED 7/person Istanbulkart",cost:"AED 42",def:true},
+      {time:"10:00",act:"Kadıköy produce market",note:"Free + AED 30 snacks",cost:"AED 180",def:true},
+      {time:"13:00",act:"Lunch: Çiya Sofrası",note:"AED 70/person",cost:"AED 420",def:true},
+      {time:"15:00",act:"Moda promenade walk",note:"Free",cost:"Free",def:true},
+      {time:"17:00",act:"Çamlıca Hill view (taxi)",note:"AED 30 taxi + AED 30 tower",cost:"AED 360",def:false},
+      {time:"19:30",act:"Dinner: local meyhane Kadıköy",note:"AED 60/person",cost:"AED 360",def:true}
+    ]},
+    mid:{dayBudget:"AED 600",activities:[
+      {time:"09:00",act:"Ferry Eminönü → Kadıköy",note:"AED 15/person",cost:"AED 90",def:true},
+      {time:"10:00",act:"Kadıköy market + food stalls",note:"AED 50 snacking",cost:"AED 300",def:true},
+      {time:"13:00",act:"Çiya Sofrası lunch",note:"AED 80/person",cost:"AED 480",def:true},
+      {time:"15:00",act:"Moda + Bağdat Avenue shopping",note:"AED 200 budget",cost:"AED 200",def:false},
+      {time:"19:00",act:"Sunset at Moda Café",note:"AED 40/person drinks",cost:"AED 240",def:true},
+      {time:"20:30",act:"Dinner: local seafood Kadıköy",note:"AED 100/person",cost:"AED 600",def:true}
+    ]},
+    high:{dayBudget:"AED 1,400",activities:[
+      {time:"09:00",act:"Private boat to Kadıköy",note:"AED 400 small boat hire",cost:"AED 400",def:true},
+      {time:"10:30",act:"Kadıköy market private food tour",note:"AED 700 for group",cost:"AED 700",def:true},
+      {time:"13:30",act:"Çiya Sofrası tasting lunch",note:"AED 100/person",cost:"AED 600",def:true},
+      {time:"16:00",act:"Bağdat Avenue shopping",note:"AED 600 budget",cost:"AED 600",def:false},
+      {time:"20:00",act:"Dinner: Köprüaltı waterfront",note:"AED 180/person",cost:"AED 1,080",def:true}
+    ]}
+  },
+  {date:"Sat Aug 8",title:"Shopping & Final Sights",sub:"Grand Bazaar · Nişantaşı · Sapphire Tower",
+    low:{dayBudget:"AED 500",activities:[
+      {time:"09:00",act:"Grand Bazaar final shopping",note:"AED 300 budget — negotiate hard",cost:"AED 300",def:true},
+      {time:"12:00",act:"Fish sandwich at Eminönü",note:"AED 22/person",cost:"AED 132",def:true},
+      {time:"14:00",act:"Arasta Bazaar ceramics",note:"AED 200 budget",cost:"AED 200",def:false},
+      {time:"17:00",act:"Hafız Mustafa sweets for home",note:"AED 100/person",cost:"AED 600",def:true},
+      {time:"19:00",act:"Dinner: köfte farewell meal",note:"AED 50/person",cost:"AED 300",def:true}
+    ]},
+    mid:{dayBudget:"AED 1,200",activities:[
+      {time:"09:00",act:"Grand Bazaar shopping",note:"AED 400 budget pp",cost:"AED 2,400",def:true},
+      {time:"12:00",act:"Lunch: Pandeli",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"14:00",act:"Sapphire Tower observation deck",note:"AED 55/person",cost:"AED 330",def:false},
+      {time:"16:30",act:"Hafız Mustafa + lokum shopping",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"20:00",act:"Farewell dinner: Neolokal",note:"AED 280/person",cost:"AED 1,680",def:true}
+    ]},
+    high:{dayBudget:"AED 3,000",activities:[
+      {time:"09:30",act:"Private Grand Bazaar shopping tour",note:"AED 700 guide + AED 800 shopping",cost:"AED 1,500",def:true},
+      {time:"13:00",act:"Lunch: upscale Sultanahmet",note:"AED 160/person",cost:"AED 960",def:true},
+      {time:"15:00",act:"İstinye Park luxury shopping",note:"AED 1,000+ budget",cost:"AED 1,000",def:false},
+      {time:"17:30",act:"Hafız Mustafa sweets haul",note:"AED 200/person",cost:"AED 1,200",def:true},
+      {time:"20:30",act:"Farewell dinner: Mikla or Turk Fatih",note:"AED 450/person",cost:"AED 2,700",def:true}
+    ]}
+  },
+  {date:"Sun Aug 9",title:"Last Morning & Departure Prep",sub:"Final Bosphorus moment · packing · last coffee",
+    low:{dayBudget:"AED 150",activities:[
+      {time:"07:30",act:"Early Bosphorus walk — free and beautiful",note:"Free",cost:"Free",def:true},
+      {time:"09:00",act:"Final simit + çay breakfast",note:"AED 15/person",cost:"AED 90",def:true},
+      {time:"11:00",act:"Check out · store luggage",note:"Most hotels hold bags",cost:"Free",def:true},
+      {time:"13:00",act:"Last lunch: neighbourhood lokanta",note:"AED 40/person",cost:"AED 240",def:true},
+      {time:"15:00",act:"Head to IST airport (Havaist bus)",note:"AED 130/person",cost:"AED 780",def:true}
+    ]},
+    mid:{dayBudget:"AED 400",activities:[
+      {time:"07:30",act:"Sunrise Bosphorus walk",note:"Free",cost:"Free",def:true},
+      {time:"09:00",act:"Final Turkish breakfast",note:"AED 65/person",cost:"AED 390",def:true},
+      {time:"11:00",act:"Last coffee at Kronotrop or Petra",note:"AED 30/person",cost:"AED 180",def:true},
+      {time:"13:00",act:"Check out + final lokum shopping",note:"AED 80/person",cost:"AED 480",def:true},
+      {time:"15:00",act:"Havaist bus to IST",note:"AED 130/person",cost:"AED 780",def:true}
+    ]},
+    high:{dayBudget:"AED 700",activities:[
+      {time:"07:30",act:"Sunrise photo walk",note:"Free",cost:"Free",def:true},
+      {time:"09:00",act:"Hotel breakfast",note:"Included in room",cost:"AED 0",def:true},
+      {time:"11:00",act:"Duty-free shopping at hotel area",note:"AED 200+ Turkish goods",cost:"AED 200",def:false},
+      {time:"13:00",act:"Last lunch: hotel or nearby",note:"AED 130/person",cost:"AED 780",def:true},
+      {time:"15:00",act:"Private car to IST airport",note:"AED 370",cost:"AED 370",def:true}
+    ]}
+  }
+];
+
+// Hotel costs for itinerary header (12 nights total · 2 rooms)
+const hotelCosts = {
+  low:{name:"Sirkeci budget hotel (2 rooms)",perRoomAED:320,rooms:2,nights:12},
+  mid:{name:"Seven Hills Palace / Sura (2 rooms)",perRoomAED:480,rooms:2,nights:12},
+  high:{name:"Four Seasons Sultanahmet / Conrad (2 rooms)",perRoomAED:1600,rooms:2,nights:12}
+};
+
+// ══════════════════════════════════════════
+// RENDER FUNCTIONS
+// ══════════════════════════════════════════
+
+function renderHotels(){
+  const tabsEl = document.getElementById('areaTabs');
+  const contentEl = document.getElementById('areaContent');
+  hotelAreas.forEach((area,i)=>{
+    const tb = document.createElement('button');
+    tb.className='area-tab'+(i===0?' active':'');
+    tb.textContent=area.name;
+    tb.onclick=()=>{
+      document.querySelectorAll('.area-tab').forEach(b=>b.classList.remove('active'));
+      tb.classList.add('active');
+      document.querySelectorAll('.area-section').forEach(s=>s.classList.remove('active'));
+      document.getElementById('area-'+area.id).classList.add('active');
+    };
+    tabsEl.appendChild(tb);
+    const sec = document.createElement('div');
+    sec.className='area-section'+(i===0?' active':'');
+    sec.id='area-'+area.id;
+    const tierColors={Value:'badge-teal','Mid':'badge-stone','Mid-High':'badge-blue',Luxury:'badge-gold','Ultra Luxury':'badge-red'};
+    const typeColors={Hotel:'hb-hotel',Airbnb:'hb-airbnb'};
+    sec.innerHTML=`
+      <div class="area-header">
+        <div class="area-name">${area.name}</div>
+        <div class="area-desc">${area.desc}<br><span style="color:#c9963a;font-size:.7rem">Vibe: ${area.vibe}</span></div>
+      </div>
+      <div class="grid-2">
+        ${area.hotels.map(h=>`
+          <div class="hotel-card">
+            <div class="hotel-head">
+              <div>
+                <div style="margin-bottom:4px">
+                  <span class="hotel-badge ${typeColors[h.type]||'hb-hotel'}">${h.type}</span>
+                  <span class="hotel-badge ${tierColors[h.tier]||'hb-value'}">${h.tier}</span>
+                </div>
+                <div class="hotel-name">${h.name}</div>
+                <div class="hotel-type-area">${area.name} · ${h.note}</div>
+              </div>
+              <div class="hotel-price-block">
+                <div class="hotel-price">AED ${h.priceAED.toLocaleString()}</div>
+                <div class="hotel-price-usd">$${usd(h.priceAED)}/night</div>
+              </div>
+            </div>
+            <div class="hotel-body">
+              <div class="hotel-pros">${h.pros.map(p=>`<div class="pro">${p}</div>`).join('')}</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap">${h.tags.map(t=>`<span class="badge badge-stone">${t}</span>`).join('')}</div>
+              <div style="margin-top:10px;font-family:'DM Mono',monospace;font-size:.68rem;color:var(--teal)">12 nights (2 rooms): AED ${(h.priceAED*2*12).toLocaleString()} / $${usd(h.priceAED*2*12)}</div>
+            </div>
+          </div>`).join('')}
+      </div>`;
+    contentEl.appendChild(sec);
+  });
+}
+
+function renderFlights(){
+  document.getElementById('dxbFlights').innerHTML=dxbFlights.map(f=>`
+    <div class="f-card">
+      <div class="f-airline-name">${f.airline}</div>
+      <div class="f-type">${f.type}</div>
+      <div class="f-price">AED ${f.priceAED.toLocaleString()} <span style="font-size:.7rem;color:var(--stone)">/ $${usd(f.priceAED)}</span></div>
+      <div class="f-price-sub">${f.note}</div>
+      <div class="f-details">${f.details}</div>
+    </div>`).join('');
+  document.getElementById('dfwFlights').innerHTML=dfwFlights.map(f=>`
+    <div class="f-card">
+      <div class="f-airline-name">${f.airline}</div>
+      <div class="f-type">${f.type}</div>
+      <div class="f-price">AED ${f.priceAED.toLocaleString()} <span style="font-size:.7rem;color:var(--stone)">/ $${usd(f.priceAED)}</span></div>
+      <div class="f-price-sub">${f.note}</div>
+      <div class="f-details">${f.details}</div>
+    </div>`).join('');
+}
+
+function renderAttractions(){
+  const el=document.getElementById('attrContent');
+  el.innerHTML=attrCategories.map(cat=>`
+    <div class="food-cat-title"><span>${cat.emoji}</span>${cat.cat}</div>
+    <div class="grid-3" style="margin-bottom:6px">
+      ${cat.places.map(p=>`
+        <div class="attr-card">
+          <div class="attr-name">${p.name}</div>
+          <div class="attr-area">📍 ${p.area} · ⏱ ${p.dur}</div>
+          <div class="attr-desc">${p.desc}</div>
+          <div class="attr-fee">${p.fee}${p.feeAED>0?' / $'+usd(p.feeAED)+' pp':''}</div>
+          <div class="attr-tip">💡 ${p.tip}</div>
+          <div style="font-size:.66rem;color:var(--stone);margin-top:4px">🕐 ${p.open}</div>
+        </div>`).join('')}
+    </div>`).join('');
+}
+
+function renderDaytrips(){
+  document.getElementById('dtGrid').innerHTML=daytrips.map(d=>`
+    <div class="dt-card">
+      <div class="dt-head">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+          <div>
+            <div class="dt-name">${d.name}</div>
+            <div class="dt-meta">📍 ${d.dist} · AED ${d.costAED[0]}–${d.costAED[1]} pp / $${usd(d.costAED[0])}–$${usd(d.costAED[1])}</div>
+          </div>
+        </div>
+      </div>
+      <div class="dt-body">
+        <p class="card-desc">${d.desc}</p>
+        <div style="margin-bottom:10px">${d.transport.map(t=>`<span class="t-tag">${t}</span>`).join('')}</div>
+        <div class="scores">
+          ${['beauty','nature','access','crowd'].map(k=>`
+            <div class="score-row">
+              <span class="score-label">${k}</span>
+              <div class="score-bar"><div class="score-fill" style="width:${d[k]*10}%"></div></div>
+              <span class="score-val">${d[k]}/10</span>
+            </div>`).join('')}
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:var(--mist);border-radius:8px;font-size:.71rem;color:#1d5a4d;line-height:1.5">💡 ${d.tip}</div>
+      </div>
+    </div>`).join('');
+}
+
+function renderFood(){
+  document.getElementById('foodContent').innerHTML=foodData.map(cat=>`
+    <div class="food-cat-title"><span>${cat.emoji}</span>${cat.cat}</div>
+    <div class="food-grid">
+      ${cat.places.map(p=>`
+        <div class="food-card">
+          <div class="food-name">${p.name}</div>
+          <div class="food-loc">📍 ${p.loc}</div>
+          <div class="food-desc">${p.desc}</div>
+          <div class="food-ratings">
+            <span class="f-rate">💰 <strong>${p.ratings.cost}/10</strong></span>
+            <span class="f-rate">⭐ <strong>${p.ratings.quality}/10</strong></span>
+            <span class="f-rate">🌅 view <strong>${p.ratings.view}/10</strong></span>
+            <span class="f-rate">✨ vibe <strong>${p.ratings.vibe}/10</strong></span>
+          </div>
+        </div>`).join('')}
+    </div>`).join('');
+}
+
+// ══════ ITINERARY WITH CHECKBOXES ══════
+
+let currentPlan = 'low';
+const checkedItems = {low:{},mid:{},high:{}};
+
+function renderItinerary(){
+  const container = document.getElementById('itinPlans');
+  ['low','mid','high'].forEach(tier=>{
+    const plan = document.createElement('div');
+    plan.className='itin-plan'+(tier==='low'?' active':'');
+    plan.id='plan-'+tier;
+
+    const colors={low:var_teal,mid:'#8a6010',high:var_red};
+    const labels={low:'🌿 Budget-Friendly',mid:'⭐ Balanced Mid-Range',high:'✨ Premium High-End'};
+
+    const hc = hotelCosts[tier];
+    const hotelTotal = hc.perRoomAED * hc.rooms * hc.nights;
+
+    plan.innerHTML=`
+      <div class="cost-summary ${tier}">
+        <div class="cost-title">${labels[tier]}</div>
+        <div class="cost-grid">
+          <div class="cost-item">
+            <div class="cost-item-label">Hotel (12 nights)</div>
+            <div class="cost-item-val" style="color:${tier==='low'?'#2E7D6E':tier==='mid'?'#8a6010':'var(--red)'}">AED ${hotelTotal.toLocaleString()}</div>
+            <div style="font-size:.65rem;color:#777">$${usd(hotelTotal)} total · ${hc.rooms} rooms</div>
+          </div>
+          <div class="cost-item">
+            <div class="cost-item-label">Hotel Detail</div>
+            <div style="font-size:.75rem;font-weight:600">${hc.name}</div>
+            <div style="font-size:.65rem;color:#777">AED ${hc.perRoomAED}/room/night · $${usd(hc.perRoomAED)}</div>
+          </div>
+          <div class="cost-item">
+            <div class="cost-item-label">Selected Activities</div>
+            <div class="cost-item-val" id="actCost-${tier}">AED –</div>
+            <div style="font-size:.65rem;color:#777" id="actCostUSD-${tier}"></div>
+          </div>
+          <div class="cost-item">
+            <div class="cost-item-label">Grand Total (trip)</div>
+            <div class="cost-item-val" id="grandTotal-${tier}" style="color:${tier==='low'?'#2E7D6E':tier==='mid'?'#8a6010':'var(--red)'}">AED –</div>
+            <div style="font-size:.65rem;color:#777" id="grandTotalUSD-${tier}"></div>
+          </div>
+        </div>
+        <div class="cost-total" id="costNote-${tier}">✓ Check or uncheck activities below to update the cost in real-time</div>
+      </div>
+      <div id="days-${tier}"></div>`;
+
+    container.appendChild(plan);
+
+    const daysEl = plan.querySelector(`#days-${tier}`);
+    itinDays.forEach((day,di)=>{
+      const tierData = day[tier];
+      if(!tierData) return;
+      const dayEl = document.createElement('div');
+      dayEl.className='itin-day';
+      const contentId=`dc-${tier}-${di}`;
+      const arrId=`arr-${tier}-${di}`;
+      dayEl.innerHTML=`
+        <div class="itin-day-head" onclick="toggleDay('${contentId}','${arrId}')">
+          <div class="itin-day-num ${di===0||di===itinDays.length-1?'hl':''}">${String(di+1).padStart(2,'0')}</div>
+          <div class="itin-day-info">
+            <div class="itin-day-date">${day.date}</div>
+            <div class="itin-day-title">${day.title}</div>
+            <div class="itin-day-sub">${day.sub}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
+            <span class="itin-day-cost" id="dayCost-${tier}-${di}">Calculating...</span>
+            <span class="itin-arr" id="${arrId}">▼</span>
+          </div>
+        </div>
+        <div class="itin-content" id="${contentId}">
+          <div style="font-size:.72rem;color:var(--stone);margin-bottom:10px;font-family:'DM Mono',monospace">Check activities to include in cost estimate</div>
+          <div id="actList-${tier}-${di}"></div>
+        </div>`;
+      daysEl.appendChild(dayEl);
+
+      const actListEl = dayEl.querySelector(`#actList-${tier}-${di}`);
+      tierData.activities.forEach((act,ai)=>{
+        const key=`${di}-${ai}`;
+        if(!(key in checkedItems[tier])) checkedItems[tier][key]=act.def;
+        const cb = document.createElement('label');
+        cb.className='itin-check'+(checkedItems[tier][key]?' checked':'');
+        cb.innerHTML=`
+          <input type="checkbox" ${checkedItems[tier][key]?'checked':''} onchange="toggleItem('${tier}',${di},${ai},this)">
+          <div class="itin-check-label">
+            <div style="display:flex;gap:6px;align-items:center">
+              <span style="font-family:'DM Mono',monospace;font-size:.62rem;color:var(--stone)">${act.time}</span>
+              <div class="itin-check-act">${act.act}</div>
+            </div>
+            <div class="itin-check-note">${act.note}</div>
+            <div class="itin-check-cost">${act.cost}</div>
+          </div>`;
+        actListEl.appendChild(cb);
+      });
+    });
+
+    updateCosts(tier);
+  });
+}
+
+function parseAED(str){
+  if(!str||str==='Free'||str==='AED 0') return 0;
+  const m=str.match(/AED\s*([\d,]+)/);
+  return m?parseInt(m[1].replace(/,/g,'')):0;
+}
+
+function updateCosts(tier){
+  let totalAct=0;
+  itinDays.forEach((day,di)=>{
+    const tierData=day[tier];
+    if(!tierData) return;
+    let dayTotal=0;
+    tierData.activities.forEach((act,ai)=>{
+      const key=`${di}-${ai}`;
+      if(checkedItems[tier][key]) dayTotal+=parseAED(act.cost);
+    });
+    totalAct+=dayTotal;
+    const dc=document.getElementById(`dayCost-${tier}-${di}`);
+    if(dc) dc.textContent=dayTotal>0?`AED ${dayTotal.toLocaleString()} / $${usd(dayTotal)}`:'AED 0';
+  });
+  const hc=hotelCosts[tier];
+  const hotelTotal=hc.perRoomAED*hc.rooms*hc.nights;
+  const grand=totalAct+hotelTotal;
+  const ac=document.getElementById(`actCost-${tier}`);
+  const acU=document.getElementById(`actCostUSD-${tier}`);
+  const gt=document.getElementById(`grandTotal-${tier}`);
+  const gtU=document.getElementById(`grandTotalUSD-${tier}`);
+  const cn=document.getElementById(`costNote-${tier}`);
+  if(ac) ac.textContent=`AED ${totalAct.toLocaleString()}`;
+  if(acU) acU.textContent=`$${usd(totalAct)} activities`;
+  if(gt) gt.textContent=`AED ${grand.toLocaleString()}`;
+  if(gtU) gtU.textContent=`$${usd(grand)} (hotel + activities)`;
+  if(cn) cn.textContent=`AED ${grand.toLocaleString()} / $${usd(grand)} total for 6 people · Hotel + selected activities`;
+}
+
+function toggleItem(tier,di,ai,el){
+  const key=`${di}-${ai}`;
+  checkedItems[tier][key]=el.checked;
+  el.closest('.itin-check').classList.toggle('checked',el.checked);
+  updateCosts(tier);
+}
+
+function toggleDay(contentId,arrId){
+  const c=document.getElementById(contentId);
+  const a=document.getElementById(arrId);
+  c.classList.toggle('open');
+  a.classList.toggle('open');
+}
+
+function showPlan(tier,btn){
+  document.querySelectorAll('.itin-plan').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.itin-tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById('plan-'+tier).classList.add('active');
+  btn.classList.add('active');
+  currentPlan=tier;
+}
+
+function showTab(id,btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+
+const var_teal='#2E7D6E';
+const var_red='#C0392B';
+
+// INIT
+renderHotels();
+renderFlights();
+renderAttractions();
+renderDaytrips();
+renderFood();
+renderItinerary();
+</script>
+</body>
+</html>
